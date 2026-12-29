@@ -266,6 +266,13 @@ dialog{width:min(520px,calc(100% - 32px));padding:33px;max-height:88vh}.dialog-e
 .fees-card p{font-size:13px;color:var(--muted);line-height:1.9}
 .fees-pending{color:#72562e;font-weight:600}
 .fees-note{font-size:13px;color:var(--muted);margin-top:26px;line-height:1.9;max-width:900px}
+.rate-strip{display:flex;flex-wrap:wrap;align-items:center;gap:10px 28px;background:var(--navy);color:var(--white);padding:18px 28px;margin:4px 0 36px}
+.rate-strip .rate-label{font-size:13px;letter-spacing:.14em;color:#c1a575;font-weight:600}
+.rate-strip .rate-item{font-size:15px}
+.rate-strip .rate-item strong{font-size:20px;color:#ebce99;font-weight:600;margin-left:6px}
+.rate-strip .rate-note{font-size:13px;color:#cfd8cf;line-height:1.7}
+.rate-strip .rate-link{margin-left:auto;color:#ebce99;border-bottom:1px solid #c1a575;font-size:14px;padding-bottom:2px;white-space:nowrap;text-decoration:none}
+@media(max-width:800px){.rate-strip{padding:18px 20px;gap:8px 20px;margin-bottom:30px}.rate-strip .rate-link{margin-left:0}}
 @media(max-width:800px){.fees-grid{grid-template-columns:1fr}}
 
 /* ===== CSI R2 design-system overrides (2026-12-28) =====
@@ -334,6 +341,13 @@ h3{font-size:20px;line-height:1.55}
 
 <section aria-labelledby="vehicleTitle" class="section vehicle-section" id="vehicle"><div class="wrap">
 <div class="section-heading"><div><span class="section-label">汽機車諮詢</span><h2 id="vehicleTitle">汽車、機車估價諮詢</h2></div><p class="lead">提供車款、年份與分期概況，由小桀了解需求，再說明評估與辦理條件。</p></div>
+<div class="rate-strip" role="note" aria-label="費率提示">
+<span class="rate-label">費率提示</span>
+<span class="rate-item">月利率<strong>2.5%</strong></span>
+<span class="rate-item">倉棧費<strong>5%</strong></span>
+<span class="rate-note">實際金額以當票為準，正式辦理前逐項說明。</span>
+<a class="rate-link" href="process.html#fees">看費用與利率說明 →</a>
+</div>
 <div class="info-grid">
 <article class="info-card"><div class="info-title"><svg aria-hidden="true" class="icon"><use href="#i-car"></use></svg><h3>汽車諮詢</h3></div><p>有短期資金需求，希望了解車輛是否符合辦理條件，可以先從基本車況開始。</p><dl><div><dt>車輛資訊</dt><dd>品牌、車款、出廠年份與大致使用狀況。</dd></div><div><dt>權屬與分期</dt><dd>是否為本人名下、是否仍在分期；不確定時先說明狀況。</dd></div><div><dt>需要用車</dt><dd>可一併告知日常用車需求，實際安排由店家評估確認。</dd></div></dl><button class="btn navy" data-item="car" type="button">填寫汽車需求<svg aria-hidden="true" class="icon"><use href="#i-arrow"></use></svg></button></article>
 <article class="info-card"><div class="info-title"><svg aria-hidden="true" class="icon"><use href="#i-bike"></use></svg><h3>機車諮詢</h3></div><p>依車款、年份、車況與權利狀態，協助了解機車相關動產評估方向。</p><dl><div><dt>車輛資訊</dt><dd>品牌、車型、出廠年份與大致使用狀況。</dd></div><div><dt>權屬與分期</dt><dd>是否為本人名下、分期是否繳清，以及其他需先確認的情況。</dd></div><div><dt>到店準備</dt><dd>事前先確認所需文件，正式辦理時再攜帶身分與車輛相關資料。</dd></div></dl><button class="btn navy" data-item="motorcycle" type="button">填寫機車需求<svg aria-hidden="true" class="icon"><use href="#i-arrow"></use></svg></button></article>

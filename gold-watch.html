@@ -266,6 +266,13 @@ dialog{width:min(520px,calc(100% - 32px));padding:33px;max-height:88vh}.dialog-e
 .fees-card p{font-size:13px;color:var(--muted);line-height:1.9}
 .fees-pending{color:#72562e;font-weight:600}
 .fees-note{font-size:13px;color:var(--muted);margin-top:26px;line-height:1.9;max-width:900px}
+.rate-strip{display:flex;flex-wrap:wrap;align-items:center;gap:10px 28px;background:var(--navy);color:var(--white);padding:18px 28px;margin:4px 0 36px}
+.rate-strip .rate-label{font-size:13px;letter-spacing:.14em;color:#c1a575;font-weight:600}
+.rate-strip .rate-item{font-size:15px}
+.rate-strip .rate-item strong{font-size:20px;color:#ebce99;font-weight:600;margin-left:6px}
+.rate-strip .rate-note{font-size:13px;color:#cfd8cf;line-height:1.7}
+.rate-strip .rate-link{margin-left:auto;color:#ebce99;border-bottom:1px solid #c1a575;font-size:14px;padding-bottom:2px;white-space:nowrap;text-decoration:none}
+@media(max-width:800px){.rate-strip{padding:18px 20px;gap:8px 20px;margin-bottom:30px}.rate-strip .rate-link{margin-left:0}}
 @media(max-width:800px){.fees-grid{grid-template-columns:1fr}}
 
 /* ===== CSI R2 design-system overrides (2026-12-28) =====
@@ -333,6 +340,13 @@ h3{font-size:20px;line-height:1.55}
 
 <section aria-labelledby="goldWatchTitle" class="section item-section" id="gold-watch"><div class="wrap">
 <div class="section-heading"><div><span class="section-label">黃金名錶</span><h2 id="goldWatchTitle">黃金珠寶與精品名錶估價</h2></div><p class="lead">先提供你知道的資訊即可。不清楚重量、純度或型號，也可以先詢問小桀。</p></div>
+<div class="rate-strip" role="note" aria-label="費率提示">
+<span class="rate-label">費率提示</span>
+<span class="rate-item">月利率<strong>2.5%</strong></span>
+<span class="rate-item">倉棧費<strong>5%</strong></span>
+<span class="rate-note">實際金額以當票為準，正式辦理前逐項說明。</span>
+<a class="rate-link" href="process.html#fees">看費用與利率說明 →</a>
+</div>
 <div class="info-grid">
 <article class="info-card" id="gold-jewelry"><div class="info-title"><svg aria-hidden="true" class="icon"><use href="#i-gem"></use></svg><h3>黃金・珠寶</h3></div><p>金飾、K 金、鑽石與珠寶首飾，依實際物品條件評估。</p><dl><div><dt>評估重點</dt><dd>重量、純度、品質與市場行情。</dd></div><div><dt>先提供什麼</dt><dd>物品種類、約略重量與希望周轉金額；不確定的資料可略過。</dd></div><div><dt>到店準備</dt><dd>物品本體、本人有效身分證明；購買證明如有可一併準備。</dd></div></dl><button class="btn navy" data-item="gold" type="button">詢問黃金珠寶<svg aria-hidden="true" class="icon"><use href="#i-arrow"></use></svg></button></article>
 <article class="info-card" id="luxury-watch"><div class="info-title"><svg aria-hidden="true" class="icon"><use href="#i-watch"></use></svg><h3>名錶評估</h3></div><p>依品牌、型號、保存狀況與配件，了解物品的評估條件。</p><dl><div><dt>評估重點</dt><dd>品牌、型號、品況、配件與市場行情。</dd></div><div><dt>先提供什麼</dt><dd>品牌與型號、使用狀況、是否有盒裝或保卡。</dd></div><div><dt>到店準備</dt><dd>手錶本體、本人有效身分證明；盒裝、保卡與購買證明如有可一併準備。</dd></div></dl><button class="btn navy" data-item="watch" type="button">詢問名錶估價<svg aria-hidden="true" class="icon"><use href="#i-arrow"></use></svg></button></article>
